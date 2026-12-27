@@ -1,0 +1,27 @@
+# 대회 제공 데이터·가공 데이터 (대회 규정상 공개 금지)
+data/raw/
+data/processed/
+# 상가정보 원본 (용량 초과, 공공데이터포털에서 내려받기)
+data/external/store/
+# 대회 데이터로 만든 결과 (격자 값 포함)
+outputs/tables/
+outputs/maps/
+outputs/dashboard/
+# 문서·기타
+*.docx
+*.pdf
+.ipynb_checkpoints/
+.DS_Store
+# 대회 데이터가 드러나는 그림 (격자 지도, 일별 매출)
+outputs/figures/05_daily_sales_tmax.png
+outputs/figures/07_chuncheon_outdoor_pred.png
+outputs/figures/14_grid_types_map.png
+outputs/figures/15_heat_vulnerability_map.png
+outputs/figures/15_rain_vulnerability_map.png
+# 유동인구 값이 드러나는 그림, 카드 원업종 분류표
+outputs/figures/01_Daily_Flow_Population_Gangnam_Chuncheon.png
+outputs/figures/02_Age_Flow_Population_Heatmap.png
+outputs/figures/03_Hourly_Flow_Population_Gangnam_Chuncheon.png
+outputs/figures/04_Weekend_Flow_Dependency_Gangnam_Chuncheon.png
+outputs/figures/14_grid_type_profile.png
+docs/industry_mapping.csv
