@@ -170,7 +170,7 @@ flowchart LR
 
 ## 8. 실행 방법
 
-1. 이 저장소를 Google Drive `MyDrive/` 아래에 두고 폴더 이름을 **`bigcontest-2026`**으로 바꿉니다. 노트북은 `/content/drive/MyDrive/bigcontest-2026` 경로 기준입니다.
+1. 이 저장소를 Google Drive `MyDrive/` 아래에 두고 폴더 이름을 `bigcontest-2026`으로 바꿉니다. 노트북은 `/content/drive/MyDrive/bigcontest-2026` 경로 기준입니다.
 2. [`data/README.md`](data/README.md)대로 대회 데이터와 상가정보를 넣습니다.
 3. Google Colab에서 노트북을 번호 순서대로 실행합니다.
 
