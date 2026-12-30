@@ -88,8 +88,7 @@ flowchart LR
 | 호우일 매출 변화 (비가 거의 안 온 날(1mm 미만) 대비, FDR 보정 후 유의) | 없음 | 야외레저 **−53.4%**, 카페·제과 −8.4%, 자동차 −8.0% |
 | 폭염일 매출 변화 (FDR 보정 후 유의) | 없음 | 60대 이상 여가·외출형 **−18.9%** |
 | 호우 × 연령 (FDR 보정 후 유의) | 없음 | 60대 이상 여가·외출형 −44.9%, 40~50대 −35.7% |
-| 추정 피해 (2025.7~9) | 없음 | 호우가 폭염의 **약 10배** |
-| 기후 취약 격자 (예상 감소율 5% 이상) | 0칸 | 380칸 (이중 취약 31칸, 87%가 낮·고령형) |
+| 기후 취약 격자 (예상 감소율 5% 이상) | 0칸 | 380칸 (이중 취약 31칸) |
 
 - 78개 검정(13업종 × 2지역 × 3날씨)에 FDR(BH) 보정을 적용해 우연히 나온 결과를 걸렀습니다.
 - 폭염 기준을 31·32℃·체감 33℃로, 호우 기준을 20·50mm로 바꿔도 춘천 야외레저 호우 효과는 −51.5% ~ −58.0%로 유지됐습니다.
@@ -97,7 +96,7 @@ flowchart LR
 
 <table><tr><td width="50%" valign="top" align="center"><img src="outputs/figures/06_A_effects.png" width="100%"><br><sub>업종 × 지역 날씨 효과 (06, 보정 전 추정치)</sub></td><td width="50%" valign="top" align="center"><img src="outputs/figures/16_fig7_heat_age.png" width="100%"><br><sub>폭염일 연령 × 소비 유형별 매출 변화 (06 H4)</sub></td></tr></table>
 
-<table><tr><td width="50%" valign="top" align="center"><img src="outputs/figures/08_damage.png" width="100%"><br><sub>2025년 7~9월 업종별 누적 추정 손실, 진한 막대 = 유의 (08)</sub></td><td width="50%" valign="top" align="center"><img src="outputs/figures/16_fig_grid_forecast.png" width="100%"><br><sub>상권 유형별 호우 예측, 10·30·45mm (07 모델)</sub></td></tr></table>
+<p align="center"><img src="outputs/figures/16_fig_grid_forecast.png" width="60%"><br><sub>상권 유형별 호우 예측, 10·30·45mm (07 모델)</sub></p>
 
 > 상권 유형 지도(14)와 폭염·호우 취약 지도(15)는 격자별 값이 드러나 이 저장소에 포함하지 않습니다.
 
